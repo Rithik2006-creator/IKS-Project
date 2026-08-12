@@ -20,7 +20,7 @@ if "messages" not in st.session_state:
 if "final_result" not in st.session_state:
     st.session_state.final_result = None
 
-API_BASE_URL = "http://localhost:8000/chat"
+API_BASE_URL = "https://daughter-hat-exhibit-advertising.trycloudflare.com/chat"
 
 #  PAGE 1: 
 if st.session_state.page == "chat_page":
